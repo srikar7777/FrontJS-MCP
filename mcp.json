@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "frontend-craftsmanship": {
+      "command": "node",
+      "args": ["/Users/srikarmaddena/Desktop/FrontJS/mcp-server/dist/index.js"],
+      "autoApprove": [
+        "get_design_questions",
+        "analyze_context",
+        "generate_component",
+        "audit_component",
+        "get_animation_code",
+        "generate_design_system",
+        "list_skills"
+      ],
+      "disabled": false
+    }
+  }
+}
